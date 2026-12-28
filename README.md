@@ -2,7 +2,7 @@
 
 A terminal arcade game written in C-style C++ with ncurses, in a single source file. You fly a bird, catch falling stars, avoid hunters, and can call a taxi for safety.
 
-First-semester university project (Gdańsk University of Technology, winter 2025/26), cleaned up in December 2026.
+I made this project in my first year of university, at Gdańsk University of Technology (first semester, winter 2025/26). I cleaned it up in December 2026.
 
 ![Gameplay: the bird, falling stars, hunters and the taxi](docs/gameplay.gif)
 
