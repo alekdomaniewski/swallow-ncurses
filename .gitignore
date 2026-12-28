@@ -1,0 +1,10 @@
+# build output
+swallow
+*.o
+*.dSYM/
+
+# macOS
+.DS_Store
+
+# scores saved by the game
+playerlog.txt
