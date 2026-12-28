@@ -396,7 +396,7 @@ void stats_print(WINDOW *statswin, Swallow *player, int level, int time_left, in
     mvwprintw(statswin, 3, 30, "LEVEL: %d", level);
     if (time_left < 0)
         time_left = 0;
-    mvwprintw(statswin, 1, 50, "TIME: %d", time_left);
+    mvwprintw(statswin, 1, 58, "TIME: %d", time_left);
     if (color_pair > 0) {
         wattroff(statswin, COLOR_PAIR(color_pair));
     }
