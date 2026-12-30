@@ -106,5 +106,4 @@ AddressSanitizer found a heap use-after-free on exit: the level array was freed 
 
 - Keys work only in lowercase, so Caps Lock disables the controls.
 - Resizing the terminal during play can leave the picture garbled until the next level.
-- Hunters on level 5 are drawn black on black, so they are nearly invisible.
 - The macOS build has not been tested since the cleanup.

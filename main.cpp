@@ -135,7 +135,7 @@ void init_colors() {
         init_pair(50, COLOR_WHITE, COLOR_BLACK);   // frame
         init_pair(51, COLOR_MAGENTA, COLOR_BLACK); // bird
         init_pair(52, COLOR_YELLOW, COLOR_BLACK);  // stars
-        init_pair(53, COLOR_BLACK, COLOR_BLACK);   // hunters
+        init_pair(53, COLOR_RED, COLOR_BLACK);     // hunters
         // the sky stays black on purpose, the objects are hard to see on other backgrounds
     }
 }
